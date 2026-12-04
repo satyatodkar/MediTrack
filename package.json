@@ -1,0 +1,24 @@
+{
+  "name": "meditrack-android",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "android:sync": "npm run build && cap sync android",
+    "android:patch": "node scripts/patch-android.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/filesystem": "7.0.1",
+    "@capacitor/local-notifications": "^7.0.7",
+    "@capacitor/share": "7.0.4",
+    "@fontsource-variable/inter": "5.2.8"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "vite": "^6.3.5"
+  }
+}
