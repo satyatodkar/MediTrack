@@ -5,3 +5,4 @@ android/
 .env
 .env.*
 !.env.example
+*-debug.log
